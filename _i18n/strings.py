@@ -60,6 +60,13 @@ T = [
     ("modern letisztultság", "modern simplicity", "moderne Klarheit"),
     ("Fedezze fel", "Explore", "Entdecken"),
     ("Hívjon most", "Call now", "Jetzt anrufen"),
+    ("Írjon üzenetet", "Send a message", "Nachricht senden"),
+    ("Egyeztessük a megtekintést üzenetben: írja meg, mikor jönne, és hamarosan válaszolok.",
+     "Let's arrange a viewing by message: tell me when you would like to come, and I will get back to you shortly.",
+     "Vereinbaren wir die Besichtigung per Nachricht: Schreiben Sie mir, wann Sie kommen möchten, ich melde mich in Kürze."),
+    ("Üzenet", "Message", "Nachricht"),
+    ("WhatsApp-üzenet küldése", "Send a WhatsApp message", "WhatsApp-Nachricht senden"),
+    ("Kapcsolat", "Contact", "Kontakt"),
     ("A lakás Facebook-oldala", "The apartment on Facebook", "Die Wohnung auf Facebook"),
     ("Adatkezelés", "Privacy policy (HU)", "Datenschutz (HU)"),
     ("Hívás", "Call", "Anrufen"),
@@ -366,6 +373,7 @@ T = [
 # Raw replacements in the page scripts: gallery matching rules that look at
 # the (now translated) image descriptions, and the slider's "next" check.
 RAW = [
+    ("J%C3%B3%20napot%21%20%C3%89rdekl%C5%91d%C3%B6m%20a%20bajai%20belv%C3%A1rosi%20lak%C3%A1s%20ir%C3%A1nt.%20Mikor%20lehetne%20megn%C3%A9zni%3F", "Hello%21%20I%27m%20interested%20in%20the%20apartment%20in%20Baja%20town%20centre.%20When%20could%20I%20view%20it%3F", "Guten%20Tag%21%20Ich%20interessiere%20mich%20f%C3%BCr%20die%20Wohnung%20in%20der%20Innenstadt%20von%20Baja.%20Wann%20k%C3%B6nnte%20ich%20sie%20besichtigen%3F"),
     ('href="adatkezeles.html"', 'href="../adatkezeles.html"', 'href="../adatkezeles.html"'),
     ("page: /homlokzat/i", "page: /façade/i", "page: /Fassade/i"),
     ("page: /utcai ablaka/i", "page: /street windows/i", "page: /Straßenfenster/i"),
